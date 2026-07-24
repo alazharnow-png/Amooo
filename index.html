@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>إلى أماني 🤍</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- خط El Messiri البناتي الناعم والمميز جداً -->
+    <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+
+    <main class="container">
+        
+        <!-- الهيدر والعنوان -->
+        <header class="hero-section">
+            <span class="badge">عالمكِ الخاص</span>
+            <h1 class="main-title">أماني</h1>
+            <p class="hero-quote">"لم تكوني يوماً خياراً، كنتِ الديار، والسكينة، وكل الأمان."</p>
+        </header>
+
+        <!-- 🎡 عجلة الحظ المظبوطة بـ Canvas -->
+        <section class="game-section glass">
+            <h2 class="section-title">✨ عجلة نصيبكِ اليوم ✨</h2>
+            <p class="section-subtitle">دوسي على الزرار وشوفي العجلة هتقولك إيه!</p>
+            
+            <div class="wheel-wrapper">
+                <div class="wheel-pointer">🔻</div>
+                <canvas id="wheelCanvas" width="300" height="300"></canvas>
+            </div>
+            
+            <button class="action-btn" id="spinBtn" onclick="spinWheel()">دوري العجلة ✨</button>
+            <div class="result-pop" id="wheelResult"></div>
+        </section>
+
+        <!-- 🎮 لعبة فرقعة الفقاعات -->
+        <section class="game-section glass">
+            <h2 class="section-title">🫧 اكشفي السر</h2>
+            <p class="section-subtitle">فرقعي الفقاعات بإصبعك عشان تشوفي الصورة المستخبية!</p>
+            
+            <div class="scratch-container" id="bubbleContainer">
+                <img src="./imag/1.jpeg" alt="أماني" class="hidden-photo">
+                <div class="bubbles-overlay" id="bubblesOverlay"></div>
+            </div>
+        </section>
+
+        <!-- الكروت التفاعلية -->
+        <section class="messages-section">
+            <div class="card glass">
+                <div class="card-icon">✨</div>
+                <h3>حضورك يُربك العتمة</h3>
+                <p>في كل مرة تنظرين إليّ فيها، أشعر وكأن العالم يهدأ فجأة، وكأن كل الصخب ينتهي في محيط عينيكِ.</p>
+            </div>
+
+            <div class="card glass">
+                <div class="card-icon">🌿</div>
+                <h3>الأمان الذي أبحث عنه</h3>
+                <p>وجودك أعمق بكثير من مجرد حب؛ أنتِ المساحة الوحيدة في هذا العالم التي أستطيع فيها أن أكون أنا.. بكل بساطة.</p>
+            </div>
+        </section>
+
+        <!-- معرض الصور -->
+        <section class="gallery-section">
+            <h2 class="section-title">معرض الصور 📸</h2>
+            <p class="section-subtitle">اسحبي الصور يمين وشمال، واضغطي للزوم!</p>
+
+            <div class="mobile-slider">
+                <div class="photo-frame" onclick="openLightbox(this)">
+                    <img src="./imag/5.jpeg" alt="أماني">
+                    <div class="overlay"><span>عينيكِ تفوق كل أمنية.</span></div>
+                </div>
+                <div class="photo-frame" onclick="openLightbox(this)">
+                    <img src="./imag/3-1.jpeg" alt="أماني">
+                    <div class="overlay"><span>ضحكتكِ تبني مجرة ثانية.</span></div>
+                </div>
+                <div class="photo-frame" onclick="openLightbox(this)">
+                    <img src="./imag/9.jpeg" alt="أماني">
+                    <div class="overlay"><span>في حسنكِ يتوقف الوقت.</span></div>
+                </div>
+                <div class="photo-frame" onclick="openLightbox(this)">
+                    <img src="./imag/8.jpeg" alt="أماني">
+                    <div class="overlay"><span>أنتِ الأمان دائماً.</span></div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>صُنع بكل حب لـ أماني 🤍</p>
+        </footer>
+
+    </main>
+
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <img id="lightboxImg" src="" alt="أماني">
+    </div>
+
+    <script src="./code.js"></script>
+</body>
+</html>
